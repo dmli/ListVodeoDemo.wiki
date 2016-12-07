@@ -1,7 +1,7 @@
 Welcome to the ListVodeoDemo wiki!
 
 BasicMultiTypeAdapter在BaseAdapter的基础上增加了一个支持多种item类型的功能。
-
 VideoListVideoHolderImage，VideoListVideoHolderVideo为两种Item类型，具体使用方式可以参考源码.
-
 TextureVideoPlayView用来播放小视频的View
+
+Demo很粗糙，仅作为提供参考
